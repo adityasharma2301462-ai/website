@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Anshika, Will You Be My Valentine? 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Background Slideshow -->
+    <div class="background-slideshow">
+        <div class="slide active" style="background-image: url('photo_1_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_2_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_3_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_4_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_5_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_6_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_7_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_8_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_9_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_10_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_11_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_12_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_13_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_14_2026-02-14_09-58-19.jpg');"></div>
+        <div class="slide" style="background-image: url('photo_15_2026-02-14_09-58-19.jpg');"></div>
+    </div>
+
+    <!-- Dark Overlay for Text Readability -->
+    <div class="overlay"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <!-- Opening Section -->
+        <section class="hero-section fade-in">
+            <div class="envelope-container">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body"></div>
+                    <div class="heart-icon">💌</div>
+                </div>
+                <p class="click-text">Click the envelope 💌</p>
+            </div>
+        </section>
+
+        <!-- Main Content (Hidden Initially) -->
+        <div class="main-content" id="mainContent">
+            <!-- First Message Section -->
+            <section class="message-section fade-in-up">
+                <div class="message-card">
+                    <h1 class="romantic-title">My Dearest Anshika 💕</h1>
+                    <p class="romantic-text">
+                        From the moment I met you and hugged you, I knew that I wanted to be with someone like you.
+                        But it was too soon for me to understand that you were the person I loved. So I waited…
+                        until I was completely sure. And when I knew — truly knew — that yes, I love her…
+                        that's when I chose to be with you.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Apology Section -->
+            <section class="message-section fade-in-up delay-1">
+                <div class="message-card">
+                    <h2 class="section-title">I'm Sorry, Anshika 🥺</h2>
+                    <p class="romantic-text">
+                        I know that whatever I do affects you deeply. And I know that lately, I was very wrong.
+                        For that, I am truly sorry. I promise that in the future, you will not feel that way again
+                        — not even once.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Big Proposal Section -->
+            <section class="proposal-section fade-in-up delay-2">
+                <div class="proposal-card">
+                    <h1 class="big-question">Anshika, Will you be my forever Valentine???? 💖</h1>
+                    <p class="investment-text">Sochkr smjhkr invest kijiye 😉</p>
+
+                    <!-- Buttons Container -->
+                    <div class="buttons-container">
+                        <button class="btn btn-yes" id="yesBtn">
+                            <span class="btn-text">YES 💘</span>
+                            <div class="btn-glow"></div>
+                        </button>
+                        <button class="btn btn-no" id="noBtn">
+                            <span class="btn-text">NO 🙃</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Success Message (Hidden Initially) -->
+            <section class="success-section" id="successSection">
+                <div class="success-card">
+                    <h1 class="success-title">Yayyy Anshika! Best decision ever ❤️</h1>
+                    <div class="celebration-hearts" id="celebrationHearts"></div>
+                </div>
+            </section>
+
+            <!-- Ending Section with Teddy Bears -->
+            <section class="ending-section fade-in-up delay-3">
+                <div class="teddy-container">
+                    <div class="ending-message">
+                        <h2 class="ending-title">Anshika & Me, Forever & Always 💕</h2>
+                        <div class="ending-emojis">🧸❤️🧸</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
